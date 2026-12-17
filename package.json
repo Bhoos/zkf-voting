@@ -1,0 +1,22 @@
+{
+  "name": "zkf-voting",
+  "version": "1.0.0",
+  "description": "Verifiable, private booth voting with zero-knowledge proofs (prototype)",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "setup": "./scripts/setup.sh",
+    "demo": "node scripts/demo.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "circom2": "^0.2.23",
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7",
+    "snarkjs": "^0.8.0"
+  }
+}
